@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: ussr-stock-statistics-bot
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: DISCORD_BOT_TOKEN
+        sync: false
+      - key: GUILD_ID
+        value: "605950584859918337"
+      - key: API_BASE_URL
+        value: "https://ussr-stock-api.batuhanylz2009.workers.dev"
+      - key: STATS_SECRET
+        sync: false
+      - key: SEND_INTERVAL_MS
+        value: "15000"
+      - key: LOG_PAYLOADS
+        value: "false"

@@ -1,0 +1,17 @@
+{
+  "name": "ussr-stock-statistics-bot",
+  "version": "1.0.0",
+  "description": "Discord statistics collector for the USSR Stock Exchange website.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0"
+  }
+}
